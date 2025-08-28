@@ -1,0 +1,237 @@
+﻿# Bookstore API
+
+Uma API REST completa para gerenciamento de livros, autores e gêneros, desenvolvida com .NET 8 e seguindo a arquitetura CQRS.
+
+## 🏗️ Arquitetura
+
+O projeto segue os princípios de Clean Architecture e CQRS (Command Query Responsibility Segregation):
+
+- **Domain**: Entidades de domínio
+- **Application**: Lógica de aplicação, DTOs, Commands, Queries e Handlers
+- **Infrastructure**: Acesso a dados e implementações externas
+- **Controllers**: Endpoints da API
+
+## 🚀 Tecnologias Utilizadas
+
+- **.NET 8**
+- **Entity Framework Core** - ORM
+- **SQL Server** - Banco de dados
+- **MediatR** - Implementação do padrão CQRS/Mediator
+- **AutoMapper** - Mapeamento de objetos
+- **FluentValidation** - Validação de dados
+- **Swagger/OpenAPI** - Documentação da API
+- **xUnit** - Testes unitários
+- **API Versioning** - Versionamento da API
+
+## 📊 Modelo de Dados
+
+### Entidades
+
+#### Genre (Gênero)
+- Id (int, PK)
+- Name (string, required, unique)
+- Description (string, optional)
+- CreatedAt, UpdatedAt (DateTime)
+
+#### Author (Autor)
+- Id (int, PK)
+- Name (string, required)
+- Biography (string, optional)
+- BirthDate (DateTime, optional)
+- Nationality (string, optional)
+- CreatedAt, UpdatedAt (DateTime)
+
+#### Book (Livro)
+- Id (int, PK)
+- Title (string, required)
+- ISBN (string, required, unique)
+- Description (string, optional)
+- PublicationDate (DateTime, optional)
+- Pages (int, optional)
+- Price (decimal, optional)
+- AuthorId (int, FK)
+- GenreId (int, FK)
+- CreatedAt, UpdatedAt (DateTime)
+
+### Relacionamentos
+- Um gênero pode ter N livros
+- Um autor pode ter N livros
+- Cada livro pertence a apenas um autor e um gênero
+
+## 🛠️ Configuração e Execução
+
+### Pré-requisitos
+- .NET 8 SDK
+- SQL Server ou LocalDB
+
+### Configuração
+
+1. **Clone o repositório**
+```bash
+git clone <repository-url>
+cd TesteIan
+```
+
+2. **Configure a string de conexão**
+Edite o arquivo `appsettings.json` ou use User Secrets:
+```json
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=BookstoreDB;Trusted_Connection=true;MultipleActiveResultSets=true"
+  }
+}
+```
+
+3. **Execute as migrações**
+```bash
+dotnet ef database update
+```
+
+4. **Execute a aplicação**
+```bash
+dotnet run
+```
+
+A API estará disponível em `https://localhost:5001` e a documentação Swagger em `https://localhost:5001`
+
+## 📚 Endpoints da API
+
+### Genres (Gêneros)
+- `GET /api/v1/genres` - Lista todos os gêneros
+- `GET /api/v1/genres/paginated` - Lista gêneros com paginação
+- `GET /api/v1/genres/{id}` - Busca gênero por ID
+- `POST /api/v1/genres` - Cria novo gênero
+- `PUT /api/v1/genres/{id}` - Atualiza gênero
+- `DELETE /api/v1/genres/{id}` - Remove gênero
+
+### Authors (Autores)
+- `GET /api/v1/authors` - Lista todos os autores
+- `GET /api/v1/authors/paginated` - Lista autores com paginação
+- `GET /api/v1/authors/{id}` - Busca autor por ID
+- `POST /api/v1/authors` - Cria novo autor
+- `PUT /api/v1/authors/{id}` - Atualiza autor
+- `DELETE /api/v1/authors/{id}` - Remove autor
+
+### Books (Livros)
+- `GET /api/v1/books` - Lista todos os livros
+- `GET /api/v1/books/paginated` - Lista livros com paginação e filtros
+- `GET /api/v1/books/{id}` - Busca livro por ID
+- `GET /api/v1/books/by-author/{authorId}` - Lista livros por autor
+- `GET /api/v1/books/by-genre/{genreId}` - Lista livros por gênero
+- `POST /api/v1/books` - Cria novo livro
+- `PUT /api/v1/books/{id}` - Atualiza livro
+- `DELETE /api/v1/books/{id}` - Remove livro
+
+## 🔍 Recursos Implementados
+
+### Paginação
+Todos os endpoints de listagem suportam paginação:
+```
+GET /api/v1/books/paginated?page=1&pageSize=10&searchTerm=fiction&authorId=1&genreId=2
+```
+
+### Busca e Filtros
+- **Gêneros**: Busca por nome e descrição
+- **Autores**: Busca por nome, biografia e nacionalidade
+- **Livros**: Busca por título, ISBN, descrição, nome do autor e gênero; filtros por autor e gênero
+
+### Validação
+- Validação de entrada com FluentValidation
+- Validação de regras de negócio
+- Tratamento de erros com respostas padronizadas
+
+### Respostas Padronizadas
+```json
+{
+  "success": true,
+  "message": "Operation completed successfully",
+  "data": { ... },
+  "errors": []
+}
+```
+
+### Status Codes HTTP
+- `200 OK` - Sucesso
+- `201 Created` - Recurso criado
+- `400 Bad Request` - Dados inválidos
+- `404 Not Found` - Recurso não encontrado
+- `500 Internal Server Error` - Erro interno
+
+## 🧪 Testes
+
+Execute os testes unitários:
+```bash
+dotnet test
+```
+
+Os testes cobrem:
+- Handlers de comandos e queries
+- Validações de entrada
+- Regras de negócio
+- Casos de erro
+
+## 📝 Boas Práticas Implementadas
+
+1. **Separation of Concerns** - Separação clara de responsabilidades
+2. **Single Responsibility Principle** - Cada classe tem uma única responsabilidade
+3. **Dependency Injection** - Inversão de dependências
+4. **Repository Pattern** - Via Entity Framework DbContext
+5. **Command Query Responsibility Segregation (CQRS)** - Separação entre comandos e consultas
+6. **Data Transfer Objects (DTOs)** - Objetos específicos para transferência
+7. **ViewModels** - Modelos para apresentação
+8. **Validation** - Validação robusta de entrada
+9. **Error Handling** - Tratamento consistente de erros
+10. **Documentation** - Documentação completa via Swagger
+11. **Versioning** - Versionamento de API
+12. **Testing** - Testes unitários abrangentes
+
+## 🔧 Ambientes
+
+### Development
+- Banco: `BookstoreDB_Dev`
+- Log Level: `Debug`
+- Swagger: Habilitado na raiz
+
+### Production
+- Banco: `BookstoreDB_Prod`
+- Log Level: `Warning`
+- Swagger: Habilitado em `/swagger`
+
+## 📦 Estrutura de Pastas
+
+```
+TesteIan/
+├── Application/
+│   ├── DTOs/
+│   ├── Features/
+│   │   ├── Authors/
+│   │   ├── Books/
+│   │   └── Genres/
+│   ├── Mappings/
+│   ├── Validators/
+│   └── ViewModels/
+├── Controllers/
+│   └── V1/
+├── Domain/
+│   └── Entities/
+├── Infrastructure/
+│   └── Data/
+├── Migrations/
+└── Tests/
+    └── Features/
+```
+
+## 🚀 Próximos Passos
+
+- [ ] Implementar autenticação e autorização
+- [ ] Adicionar cache (Redis)
+- [ ] Implementar logging estruturado (Serilog)
+- [ ] Adicionar métricas e monitoramento
+- [ ] Implementar rate limiting
+- [ ] Adicionar testes de integração
+- [ ] Containerização com Docker
+- [ ] CI/CD pipeline
+
+## 📄 Licença
+
+Este projeto é um exemplo de implementação de API REST com .NET 8 e não possui licença específica.

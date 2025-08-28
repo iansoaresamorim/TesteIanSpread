@@ -1,0 +1,86 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using TesteIan.Application.DTOs;
+using System.Text.Json;
+
+namespace TesteIan.Controllers.V1
+{
+    [ApiController]
+    [ApiVersion("1.0")]
+    [Route("api/v{version:apiVersion}/[controller]")]
+    [Produces("application/json")]
+    public class DateTestController : ControllerBase
+    {
+        /// <summary>
+        /// Endpoint para testar o comportamento de datas DateOnly
+        /// </summary>
+        /// <param name="testData">Dados com data para teste</param>
+        /// <returns>Os mesmos dados recebidos, para verificar serialização/deserialização</returns>
+        [HttpPost("test-date")]
+        public IActionResult TestDate([FromBody] DateTestDto testData)
+        {
+            return Ok(new
+            {
+                Received = testData,
+                ServerProcessed = new DateTestDto
+                {
+                    Date = testData.Date,
+                    NullableDate = testData.NullableDate,
+                    Message = $"Data recebida: {testData.Date?.ToString("yyyy-MM-dd")} | Data processada no servidor: {DateTime.Now:yyyy-MM-dd HH:mm:ss}"
+                }
+            });
+        }
+
+        /// <summary>
+        /// Endpoint para testar parsing de diferentes formatos de data
+        /// </summary>
+        /// <param name="dateString">String da data em qualquer formato</param>
+        /// <returns>Data parseada como DateOnly</returns>
+        [HttpGet("parse-date")]
+        public IActionResult ParseDate([FromQuery] string dateString)
+        {
+            try
+            {
+                var formats = new[] { "yyyy-MM-dd", "dd/MM/yyyy", "MM/dd/yyyy", "dd-MM-yyyy" };
+                DateOnly? parsedDate = null;
+
+                foreach (var format in formats)
+                {
+                    if (DateOnly.TryParseExact(dateString, format, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out var date))
+                    {
+                        parsedDate = date;
+                        break;
+                    }
+                }
+
+                if (!parsedDate.HasValue && DateOnly.TryParse(dateString, out var fallbackDate))
+                {
+                    parsedDate = fallbackDate;
+                }
+
+                if (!parsedDate.HasValue)
+                {
+                    return BadRequest($"Não foi possível parsear a data: {dateString}");
+                }
+
+                return Ok(new
+                {
+                    OriginalString = dateString,
+                    ParsedDate = parsedDate,
+                    ISOFormat = parsedDate.Value.ToString("yyyy-MM-dd"),
+                    BrazilianFormat = parsedDate.Value.ToString("dd/MM/yyyy")
+                });
+            }
+            catch (Exception ex)
+            {
+                return BadRequest($"Erro ao processar data: {ex.Message}");
+            }
+        }
+    }
+
+    public class DateTestDto
+    {
+        public DateOnly? Date { get; set; }
+        public DateOnly? NullableDate { get; set; }
+        public string Message { get; set; } = string.Empty;
+    }
+}

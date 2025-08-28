@@ -1,0 +1,76 @@
+﻿using Xunit;
+using System.Text.Json;
+using TesteIan.Application.Converters;
+using TesteIan.Application.DTOs;
+
+namespace TesteIan.Tests.Features.Converters
+{
+    public class DateOnlyJsonConverterTests
+    {
+        private readonly JsonSerializerOptions _jsonOptions;
+
+        public DateOnlyJsonConverterTests()
+        {
+            _jsonOptions = new JsonSerializerOptions
+            {
+                Converters = { new DateOnlyJsonConverter(), new DateOnlyNullableJsonConverter() },
+                PropertyNamingPolicy = null,
+                WriteIndented = true
+            };
+        }
+
+        [Fact]
+        public void DateOnlyConverter_SerializeAndDeserialize_ShouldMaintainDate()
+        {
+            var originalDate = new DateOnly(2001, 1, 1);
+            var author = new AuthorDto
+            {
+                Id = 1,
+                Name = "Test Author",
+                BirthDate = originalDate
+            };
+
+            var json = JsonSerializer.Serialize(author, _jsonOptions);
+            var deserializedAuthor = JsonSerializer.Deserialize<AuthorDto>(json, _jsonOptions);
+
+            Assert.Equal(originalDate, deserializedAuthor.BirthDate);
+        }
+
+        [Fact]
+        public void DateOnlyConverter_DeserializeBrazilianFormat_ShouldWork()
+        {
+            var json = """{"BirthDate": "01/01/2001"}""";
+            var result = JsonSerializer.Deserialize<AuthorDto>(json, _jsonOptions);
+
+            Assert.Equal(new DateOnly(2001, 1, 1), result.BirthDate);
+        }
+
+        [Fact]
+        public void DateOnlyConverter_DeserializeISOFormat_ShouldWork()
+        {
+            var json = """{"BirthDate": "2001-01-01"}""";
+            var result = JsonSerializer.Deserialize<AuthorDto>(json, _jsonOptions);
+
+            Assert.Equal(new DateOnly(2001, 1, 1), result.BirthDate);
+        }
+
+        [Fact]
+        public void DateOnlyConverter_SerializeToISOFormat_ShouldWork()
+        {
+            var author = new AuthorDto { BirthDate = new DateOnly(2001, 1, 1) };
+            var json = JsonSerializer.Serialize(author, _jsonOptions);
+
+            Assert.Contains("\"BirthDate\": \"2001-01-01\"", json);
+        }
+
+        [Fact]
+        public void DateOnlyNullableConverter_HandleNull_ShouldWork()
+        {
+            var author = new AuthorDto { BirthDate = null };
+            var json = JsonSerializer.Serialize(author, _jsonOptions);
+            var deserializedAuthor = JsonSerializer.Deserialize<AuthorDto>(json, _jsonOptions);
+
+            Assert.Null(deserializedAuthor.BirthDate);
+        }
+    }
+}

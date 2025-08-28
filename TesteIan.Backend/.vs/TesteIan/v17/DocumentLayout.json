@@ -1,0 +1,717 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Labs\\TesteIan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\readme-github.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:readme-github.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\middleware\\dateculturemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\middleware\\dateculturemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\validators\\authorvalidators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\validators\\authorvalidators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\validators\\bookvalidators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\validators\\bookvalidators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\validators\\genrevalidators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\validators\\genrevalidators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\controllers\\v1\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:controllers\\v1\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\domain\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:domain\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\converters\\dateonlyjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\converters\\dateonlyjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\start-postgres.sh||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:start-postgres.sh||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\start-postgres.bat||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:start-postgres.bat||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\books\\handlers\\bookcommandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\books\\handlers\\bookcommandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\genres\\handlers\\genrecommandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\genres\\handlers\\genrecommandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\genres\\queries\\genrequeries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\genres\\queries\\genrequeries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\viewmodels\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\viewmodels\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\domain\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:domain\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\authors\\handlers\\authorcommandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\authors\\handlers\\authorcommandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\genres\\handlers\\genrequeryhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\genres\\handlers\\genrequeryhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\dtos\\genredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\dtos\\genredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\dtos\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\dtos\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\books\\handlers\\bookqueryhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\books\\handlers\\bookqueryhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\genres\\commands\\genrecommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\genres\\commands\\genrecommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\domain\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:domain\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\authors\\commands\\authorcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\authors\\commands\\authorcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\authors\\queries\\authorqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\authors\\queries\\authorqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\authors\\handlers\\authorqueryhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\authors\\handlers\\authorqueryhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\books\\commands\\bookcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\books\\commands\\bookcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\application\\features\\books\\queries\\bookqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:application\\features\\books\\queries\\bookqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\controllers\\v1\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:controllers\\v1\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\controllers\\v1\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:controllers\\v1\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\tests\\features\\genres\\creategenrecommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:tests\\features\\genres\\creategenrecommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\tests\\features\\authors\\createauthorcommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:tests\\features\\authors\\createauthorcommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|h:\\labs\\testeian\\tests\\features\\books\\createbookcommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A14461D-2408-4198-8558-75F7F3D23DA5}|TesteIan.csproj|solutionrelative:tests\\features\\books\\createbookcommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README-GITHUB.md",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\README-GITHUB.md",
+              "RelativeDocumentMoniker": "README-GITHUB.md",
+              "ToolTip": "H:\\Labs\\TesteIan\\README-GITHUB.md",
+              "RelativeToolTip": "README-GITHUB.md",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAmwIQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-28T18:30:14.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "start-postgres.bat",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\start-postgres.bat",
+              "RelativeDocumentMoniker": "start-postgres.bat",
+              "ToolTip": "H:\\Labs\\TesteIan\\start-postgres.bat",
+              "RelativeToolTip": "start-postgres.bat",
+              "ViewState": "AgIAABYAAAAAAAAAAAAlwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000614|",
+              "WhenOpened": "2025-08-27T23:48:10.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "start-postgres.sh",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\start-postgres.sh",
+              "RelativeDocumentMoniker": "start-postgres.sh",
+              "ToolTip": "H:\\Labs\\TesteIan\\start-postgres.sh",
+              "RelativeToolTip": "start-postgres.sh",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-27T23:48:00.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "H:\\Labs\\TesteIan\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-08-27T23:47:06.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAASwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:51:04.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "appsettings.Production.json",
+              "ToolTip": "H:\\Labs\\TesteIan\\appsettings.Production.json",
+              "RelativeToolTip": "appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T17:50:48.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "H:\\Labs\\TesteIan\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T17:50:31.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Author.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Domain\\Entities\\Author.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Author.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Domain\\Entities\\Author.cs",
+              "RelativeToolTip": "Domain\\Entities\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:42:28.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Controllers\\V1\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\V1\\AuthorsController.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Controllers\\V1\\AuthorsController.cs",
+              "RelativeToolTip": "Controllers\\V1\\AuthorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:49:40.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "H:\\Labs\\TesteIan\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-27T17:57:08.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookValidators.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Validators\\BookValidators.cs",
+              "RelativeDocumentMoniker": "Application\\Validators\\BookValidators.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Validators\\BookValidators.cs",
+              "RelativeToolTip": "Application\\Validators\\BookValidators.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAASwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:43:46.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenreValidators.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Validators\\GenreValidators.cs",
+              "RelativeDocumentMoniker": "Application\\Validators\\GenreValidators.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Validators\\GenreValidators.cs",
+              "RelativeToolTip": "Application\\Validators\\GenreValidators.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:43:28.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthorValidators.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Validators\\AuthorValidators.cs",
+              "RelativeDocumentMoniker": "Application\\Validators\\AuthorValidators.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Validators\\AuthorValidators.cs",
+              "RelativeToolTip": "Application\\Validators\\AuthorValidators.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADgvxUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:43:35.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DateCultureMiddleware.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Middleware\\DateCultureMiddleware.cs",
+              "RelativeDocumentMoniker": "Application\\Middleware\\DateCultureMiddleware.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Middleware\\DateCultureMiddleware.cs",
+              "RelativeToolTip": "Application\\Middleware\\DateCultureMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T00:14:35.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "H:\\Labs\\TesteIan\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-27T17:54:14.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DateOnlyJsonConverter.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Converters\\DateOnlyJsonConverter.cs",
+              "RelativeDocumentMoniker": "Application\\Converters\\DateOnlyJsonConverter.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Converters\\DateOnlyJsonConverter.cs",
+              "RelativeToolTip": "Application\\Converters\\DateOnlyJsonConverter.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAASwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T00:14:01.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookCommandHandlers.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Books\\Handlers\\BookCommandHandlers.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Books\\Handlers\\BookCommandHandlers.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Books\\Handlers\\BookCommandHandlers.cs",
+              "RelativeToolTip": "Application\\Features\\Books\\Handlers\\BookCommandHandlers.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwIkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:48:29.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GenreCommandHandlers.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Genres\\Handlers\\GenreCommandHandlers.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Genres\\Handlers\\GenreCommandHandlers.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Genres\\Handlers\\GenreCommandHandlers.cs",
+              "RelativeToolTip": "Application\\Features\\Genres\\Handlers\\GenreCommandHandlers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:44:12.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GenreQueries.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Genres\\Queries\\GenreQueries.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Genres\\Queries\\GenreQueries.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Genres\\Queries\\GenreQueries.cs",
+              "RelativeToolTip": "Application\\Features\\Genres\\Queries\\GenreQueries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:43:58.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\ViewModels\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Application\\ViewModels\\ApiResponse.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\ViewModels\\ApiResponse.cs",
+              "RelativeToolTip": "Application\\ViewModels\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:42:57.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Book.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Domain\\Entities\\Book.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Book.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Domain\\Entities\\Book.cs",
+              "RelativeToolTip": "Domain\\Entities\\Book.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAjwBgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:42:34.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAASwHoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:43:15.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "H:\\Labs\\TesteIan\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAABAAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T17:50:15.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Application\\Mappings\\MappingProfile.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Application\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:43:22.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BookDto.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\DTOs\\BookDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\BookDto.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\DTOs\\BookDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\BookDto.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAWwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:42:50.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GenreQueryHandlers.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Genres\\Handlers\\GenreQueryHandlers.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Genres\\Handlers\\GenreQueryHandlers.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Genres\\Handlers\\GenreQueryHandlers.cs",
+              "RelativeToolTip": "Application\\Features\\Genres\\Handlers\\GenreQueryHandlers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:44:25.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthorCommandHandlers.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Authors\\Handlers\\AuthorCommandHandlers.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Authors\\Handlers\\AuthorCommandHandlers.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Authors\\Handlers\\AuthorCommandHandlers.cs",
+              "RelativeToolTip": "Application\\Features\\Authors\\Handlers\\AuthorCommandHandlers.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:44:50.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthorDto.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\DTOs\\AuthorDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\AuthorDto.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\DTOs\\AuthorDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\AuthorDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:42:44.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GenresController.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Controllers\\V1\\GenresController.cs",
+              "RelativeDocumentMoniker": "Controllers\\V1\\GenresController.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Controllers\\V1\\GenresController.cs",
+              "RelativeToolTip": "Controllers\\V1\\GenresController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:49:17.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Controllers\\V1\\BooksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\V1\\BooksController.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Controllers\\V1\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\V1\\BooksController.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAEBVwBMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:50:08.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateGenreCommandHandlerTests.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Tests\\Features\\Genres\\CreateGenreCommandHandlerTests.cs",
+              "RelativeDocumentMoniker": "Tests\\Features\\Genres\\CreateGenreCommandHandlerTests.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Tests\\Features\\Genres\\CreateGenreCommandHandlerTests.cs",
+              "RelativeToolTip": "Tests\\Features\\Genres\\CreateGenreCommandHandlerTests.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAABRwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:51:24.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreateAuthorCommandHandlerTests.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Tests\\Features\\Authors\\CreateAuthorCommandHandlerTests.cs",
+              "RelativeDocumentMoniker": "Tests\\Features\\Authors\\CreateAuthorCommandHandlerTests.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Tests\\Features\\Authors\\CreateAuthorCommandHandlerTests.cs",
+              "RelativeToolTip": "Tests\\Features\\Authors\\CreateAuthorCommandHandlerTests.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAABBwFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:51:35.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreateBookCommandHandlerTests.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Tests\\Features\\Books\\CreateBookCommandHandlerTests.cs",
+              "RelativeDocumentMoniker": "Tests\\Features\\Books\\CreateBookCommandHandlerTests.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Tests\\Features\\Books\\CreateBookCommandHandlerTests.cs",
+              "RelativeToolTip": "Tests\\Features\\Books\\CreateBookCommandHandlerTests.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAABBwHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:51:55.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GenreDto.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\DTOs\\GenreDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\GenreDto.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\DTOs\\GenreDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\GenreDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:42:39.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BookQueryHandlers.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Books\\Handlers\\BookQueryHandlers.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Books\\Handlers\\BookQueryHandlers.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Books\\Handlers\\BookQueryHandlers.cs",
+              "RelativeToolTip": "Application\\Features\\Books\\Handlers\\BookQueryHandlers.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAEwNAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:48:50.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GenreCommands.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Genres\\Commands\\GenreCommands.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Genres\\Commands\\GenreCommands.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Genres\\Commands\\GenreCommands.cs",
+              "RelativeToolTip": "Application\\Features\\Genres\\Commands\\GenreCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:43:53.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Domain\\Entities\\Genre.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Genre.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Domain\\Entities\\Genre.cs",
+              "RelativeToolTip": "Domain\\Entities\\Genre.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAMBUwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:42:23.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BookQueries.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Books\\Queries\\BookQueries.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Books\\Queries\\BookQueries.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Books\\Queries\\BookQueries.cs",
+              "RelativeToolTip": "Application\\Features\\Books\\Queries\\BookQueries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:45:19.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BookCommands.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Books\\Commands\\BookCommands.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Books\\Commands\\BookCommands.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Books\\Commands\\BookCommands.cs",
+              "RelativeToolTip": "Application\\Features\\Books\\Commands\\BookCommands.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAABBwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:45:12.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthorQueryHandlers.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Authors\\Handlers\\AuthorQueryHandlers.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Authors\\Handlers\\AuthorQueryHandlers.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Authors\\Handlers\\AuthorQueryHandlers.cs",
+              "RelativeToolTip": "Application\\Features\\Authors\\Handlers\\AuthorQueryHandlers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:45:05.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthorQueries.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Authors\\Queries\\AuthorQueries.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Authors\\Queries\\AuthorQueries.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Authors\\Queries\\AuthorQueries.cs",
+              "RelativeToolTip": "Application\\Features\\Authors\\Queries\\AuthorQueries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:44:37.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthorCommands.cs",
+              "DocumentMoniker": "H:\\Labs\\TesteIan\\Application\\Features\\Authors\\Commands\\AuthorCommands.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Authors\\Commands\\AuthorCommands.cs",
+              "ToolTip": "H:\\Labs\\TesteIan\\Application\\Features\\Authors\\Commands\\AuthorCommands.cs",
+              "RelativeToolTip": "Application\\Features\\Authors\\Commands\\AuthorCommands.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAABBwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T17:44:32.113Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

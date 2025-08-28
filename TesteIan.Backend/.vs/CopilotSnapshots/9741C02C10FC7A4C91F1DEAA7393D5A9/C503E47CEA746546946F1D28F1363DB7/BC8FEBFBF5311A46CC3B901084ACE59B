@@ -1,0 +1,45 @@
+﻿using FluentValidation;
+using TesteIan.Application.DTOs;
+
+namespace TesteIan.Application.Validators
+{
+    public class CreateAuthorValidator : AbstractValidator<CreateAuthorDto>
+    {
+        public CreateAuthorValidator()
+        {
+            RuleFor(x => x.Name)
+                .NotEmpty().WithMessage("Author name is required")
+                .MaximumLength(100).WithMessage("Author name must not exceed 100 characters");
+
+            RuleFor(x => x.Biography)
+                .MaximumLength(1000).WithMessage("Biography must not exceed 1000 characters");
+
+            RuleFor(x => x.Nationality)
+                .MaximumLength(100).WithMessage("Nationality must not exceed 100 characters");
+
+            RuleFor(x => x.BirthDate)
+                .LessThan(DateTime.Today).WithMessage("Birth date must be in the past")
+                .When(x => x.BirthDate.HasValue);
+        }
+    }
+
+    public class UpdateAuthorValidator : AbstractValidator<UpdateAuthorDto>
+    {
+        public UpdateAuthorValidator()
+        {
+            RuleFor(x => x.Name)
+                .NotEmpty().WithMessage("Author name is required")
+                .MaximumLength(100).WithMessage("Author name must not exceed 100 characters");
+
+            RuleFor(x => x.Biography)
+                .MaximumLength(1000).WithMessage("Biography must not exceed 1000 characters");
+
+            RuleFor(x => x.Nationality)
+                .MaximumLength(100).WithMessage("Nationality must not exceed 100 characters");
+
+            RuleFor(x => x.BirthDate)
+                .LessThan(DateTime.Today).WithMessage("Birth date must be in the past")
+                .When(x => x.BirthDate.HasValue);
+        }
+    }
+}

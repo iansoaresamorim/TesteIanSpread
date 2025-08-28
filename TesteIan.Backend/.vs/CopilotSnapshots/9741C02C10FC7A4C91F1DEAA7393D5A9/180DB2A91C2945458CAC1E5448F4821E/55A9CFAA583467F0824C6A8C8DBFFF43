@@ -1,0 +1,48 @@
+﻿@echo off
+REM Script para iniciar o PostgreSQL com Docker no Windows
+
+echo ?? Iniciando PostgreSQL com Docker...
+
+REM Verificar se Docker está rodando
+docker info >nul 2>&1
+if %errorlevel% neq 0 (
+    echo ? Docker não está rodando. Inicie o Docker Desktop primeiro.
+    pause
+    exit /b 1
+)
+
+REM Parar containers existentes (se houver)
+echo ?? Parando containers existentes...
+docker-compose down
+
+REM Iniciar os containers
+echo ?? Iniciando containers...
+docker-compose up -d
+
+REM Aguardar o PostgreSQL estar pronto
+echo ? Aguardando PostgreSQL ficar pronto...
+timeout /t 10 /nobreak >nul
+
+REM Verificar se os containers estão rodando
+docker ps | findstr "bookstore-postgres" >nul
+if %errorlevel% equ 0 (
+    echo ? PostgreSQL está rodando!
+    echo ?? Informações de conexão:
+    echo    Host: localhost
+    echo    Port: 5432
+    echo    Database: BookstoreDB_Dev (Development) / BookstoreDB (Production)
+    echo    Username: postgres
+    echo    Password: postgres123
+    echo.
+    echo ?? PgAdmin está disponível em: http://localhost:8080
+    echo    Email: admin@bookstore.com
+    echo    Password: admin123
+    echo.
+    echo ?? Para ver os logs: docker-compose logs -f
+    echo ?? Para parar: docker-compose down
+) else (
+    echo ? Erro ao iniciar PostgreSQL!
+    docker-compose logs
+)
+
+pause

@@ -1,0 +1,347 @@
+﻿# Bookstore API
+
+Uma API REST completa para gerenciamento de livros, autores e gêneros, desenvolvida com .NET 8 e seguindo a arquitetura CQRS.
+
+## 🏗️ Arquitetura
+
+O projeto segue os princípios de Clean Architecture e CQRS (Command Query Responsibility Segregation):
+
+- **Domain**: Entidades de domínio
+- **Application**: Lógica de aplicação, DTOs, Commands, Queries e Handlers
+- **Infrastructure**: Acesso a dados e implementações externas
+- **Controllers**: Endpoints da API
+
+## 🚀 Tecnologias Utilizadas
+
+- **.NET 8**
+- **Entity Framework Core** - ORM
+- **PostgreSQL** - Banco de dados
+- **Docker** - Containerização do banco de dados
+- **MediatR** - Implementação do padrão CQRS/Mediator
+- **AutoMapper** - Mapeamento de objetos
+- **FluentValidation** - Validação de dados
+- **Swagger/OpenAPI** - Documentação da API
+- **xUnit** - Testes unitários
+- **API Versioning** - Versionamento da API
+
+## 📊 Modelo de Dados
+
+### Entidades
+
+#### Genre (Gênero)
+- Id (int, PK)
+- Name (string, required, unique)
+- Description (string, optional)
+- CreatedAt, UpdatedAt (DateTime)
+
+#### Author (Autor)
+- Id (int, PK)
+- Name (string, required)
+- Biography (string, optional)
+- BirthDate (DateOnly, optional) - **Apenas data, sem horário**
+- Nationality (string, optional)
+- CreatedAt, UpdatedAt (DateTime)
+
+#### Book (Livro)
+- Id (int, PK)
+- Title (string, required)
+- Description (string, optional)
+- PublicationDate (DateOnly, optional) - **Apenas data, sem horário**
+- Pages (int, optional)
+- Price (decimal, optional)
+- AuthorId (int, FK)
+- GenreId (int, FK)
+- CreatedAt, UpdatedAt (DateTime)
+
+### Relacionamentos
+- Um gênero pode ter N livros
+- Um autor pode ter N livros
+- Cada livro pertence a apenas um autor e um gênero
+
+### 📅 Campos de Data
+O projeto utiliza dois tipos de campos de data:
+- **DateOnly**: Para datas que não precisam de horário (BirthDate, PublicationDate)
+- **DateTime**: Para campos de auditoria que precisam de precisão temporal (CreatedAt, UpdatedAt)
+
+### 🔧 Tratamento de Timezone
+Para resolver problemas de timezone com campos `DateOnly`, implementamos:
+- **Conversor JSON customizado** que garante serialização/deserialização correta
+- **Middleware de cultura** que força o uso de cultura invariante
+- **Suporte a múltiplos formatos** de data (ISO, brasileiro, americano)
+
+## 🛠️ Configuração e Execução
+
+### Pré-requisitos
+- .NET 8 SDK
+- Docker Desktop
+- Git
+
+### Configuração
+
+1. **Clone o repositório**
+```bash
+git clone <repository-url>
+cd TesteIan
+```
+
+2. **Inicie o PostgreSQL com Docker**
+
+**Windows:**
+```cmd
+start-postgres.bat
+```
+
+**Linux/macOS:**
+```bash
+chmod +x start-postgres.sh
+./start-postgres.sh
+```
+
+**Ou manualmente:**
+```bash
+docker-compose up -d
+```
+
+3. **Execute as migrações**
+```bash
+dotnet ef database update
+```
+
+4. **Execute a aplicação**
+```bash
+dotnet run
+```
+
+A API estará disponível em `http://localhost:5000` e a documentação Swagger em `http://localhost:5000`
+
+## 🐳 Docker Services
+
+### PostgreSQL
+- **Host**: localhost
+- **Port**: 5432
+- **Database**: BookstoreDB_Dev (Development) / BookstoreDB (Production)
+- **Username**: postgres
+- **Password**: postgres123
+
+### PgAdmin (Interface Web)
+- **URL**: http://localhost:8080
+- **Email**: admin@bookstore.com
+- **Password**: admin123
+
+### Comandos Docker Úteis
+```bash
+# Iniciar serviços
+docker-compose up -d
+
+# Ver logs
+docker-compose logs -f
+
+# Parar serviços
+docker-compose down
+
+# Parar e remover volumes (reset completo)
+docker-compose down -v
+```
+
+## 📚 Endpoints da API
+
+### Genres (Gêneros)
+- `GET /api/v1/genres` - Lista todos os gêneros
+- `GET /api/v1/genres/paginated` - Lista gêneros com paginação
+- `GET /api/v1/genres/{id}` - Busca gênero por ID
+- `POST /api/v1/genres` - Cria novo gênero
+- `PUT /api/v1/genres/{id}` - Atualiza gênero
+- `DELETE /api/v1/genres/{id}` - Remove gênero
+
+### Authors (Autores)
+- `GET /api/v1/authors` - Lista todos os autores
+- `GET /api/v1/authors/paginated` - Lista autores com paginação
+- `GET /api/v1/authors/{id}` - Busca autor por ID
+- `POST /api/v1/authors` - Cria novo autor
+- `PUT /api/v1/authors/{id}` - Atualiza autor
+- `DELETE /api/v1/authors/{id}` - Remove autor
+
+### Books (Livros)
+- `GET /api/v1/books` - Lista todos os livros
+- `GET /api/v1/books/paginated` - Lista livros com paginação e filtros
+- `GET /api/v1/books/{id}` - Busca livro por ID
+- `GET /api/v1/books/by-author/{authorId}` - Lista livros por autor
+- `GET /api/v1/books/by-genre/{genreId}` - Lista livros por gênero
+- `POST /api/v1/books` - Cria novo livro
+- `PUT /api/v1/books/{id}` - Atualiza livro
+- `DELETE /api/v1/books/{id}` - Remove livro
+
+### Date Testing (Teste de Datas)
+- `POST /api/v1/datetest/test-date` - Testa serialização/deserialização de DateOnly
+- `GET /api/v1/datetest/parse-date?dateString={date}` - Testa parsing de diferentes formatos
+
+## 🔍 Recursos Implementados
+
+### Paginação
+Todos os endpoints de listagem suportam paginação:
+```
+GET /api/v1/books/paginated?page=1&pageSize=10&searchTerm=fiction&authorId=1&genreId=2
+```
+
+### Busca e Filtros
+- **Gêneros**: Busca por nome e descrição
+- **Autores**: Busca por nome, biografia e nacionalidade
+- **Livros**: Busca por título, descrição, nome do autor e gênero; filtros por autor e gênero
+
+### Validação
+- Validação de entrada com FluentValidation
+- Validação de regras de negócio
+- Tratamento de erros com respostas padronizadas
+- Validação de datas para não permitir valores futuros
+
+### Respostas Padronizadas
+```json
+{
+  "success": true,
+  "message": "Operation completed successfully",
+  "data": { ... },
+  "errors": []
+}
+```
+
+### Formato de Datas na API
+```json
+{
+  "birthDate": "1965-07-31",        // DateOnly - formato ISO (YYYY-MM-DD)
+  "publicationDate": "1997-06-26",  // DateOnly - formato ISO (YYYY-MM-DD)
+  "createdAt": "2024-01-01T00:00:00Z",  // DateTime - formato ISO com timezone
+  "updatedAt": "2024-01-01T00:00:00Z"   // DateTime - formato ISO com timezone
+}
+```
+
+### 📅 Formatos de Data Suportados
+
+#### **Entrada (Input):**
+- **ISO**: `2001-01-01`
+- **Brasileiro**: `01/01/2001`
+- **Americano**: `01/01/2001` (MM/dd/yyyy)
+- **Europeu**: `01-01-2001`
+
+#### **Saída (Output):**
+- **Sempre ISO**: `2001-01-01` (yyyy-MM-dd)
+
+#### **Exemplos de uso:**
+```bash
+# Teste de diferentes formatos
+curl -X GET "http://localhost:5000/api/v1/datetest/parse-date?dateString=01/01/2001"
+curl -X GET "http://localhost:5000/api/v1/datetest/parse-date?dateString=2001-01-01"
+
+# Teste de serialização completa
+curl -X POST "http://localhost:5000/api/v1/datetest/test-date" \
+  -H "Content-Type: application/json" \
+  -d '{"Date": "01/01/2001"}'
+```
+
+### Status Codes HTTP
+- `200 OK` - Sucesso
+- `201 Created` - Recurso criado
+- `400 Bad Request` - Dados inválidos
+- `404 Not Found` - Recurso não encontrado
+- `500 Internal Server Error` - Erro interno
+
+## 🧪 Testes
+
+Execute os testes unitários:
+```bash
+dotnet test
+```
+
+Os testes cobrem:
+- Handlers de comandos e queries
+- Validações de entrada
+- Regras de negócio
+- Casos de erro
+- Validação de campos DateOnly
+- **Conversores JSON de data** - Teste específico de timezone
+
+## 📝 Boas Práticas Implementadas
+
+1. **Separation of Concerns** - Separação clara de responsabilidades
+2. **Single Responsibility Principle** - Cada classe tem uma única responsabilidade
+3. **Dependency Injection** - Inversão de dependências
+4. **Repository Pattern** - Via Entity Framework DbContext
+5. **Command Query Responsibility Segregation (CQRS)** - Separação entre comandos e consultas
+6. **Data Transfer Objects (DTOs)** - Objetos específicos para transferência
+7. **ViewModels** - Modelos para apresentação
+8. **Validation** - Validação robusta de entrada
+9. **Error Handling** - Tratamento consistente de erros
+10. **Documentation** - Documentação completa via Swagger
+11. **Versioning** - Versionamento de API
+12. **Testing** - Testes unitários abrangentes
+13. **Date Handling** - Uso apropriado de DateOnly vs DateTime
+14. **Timezone Safety** - Conversores JSON customizados para evitar problemas de timezone
+
+## 🔧 Ambientes
+
+### Development
+- Banco: `BookstoreDB_Dev` (PostgreSQL)
+- Log Level: `Debug`
+- Swagger: Habilitado na raiz
+
+### Production
+- Banco: `BookstoreDB_Prod` (PostgreSQL)
+- Log Level: `Warning`
+- Swagger: Habilitado em `/swagger`
+
+## 📦 Estrutura de Pastas
+
+```
+TesteIan/
+├── Application/
+│   ├── Converters/              # JSON Converters customizados
+│   ├── Middleware/              # Middlewares da aplicação
+│   ├── DTOs/
+│   ├── Features/
+│   │   ├── Authors/
+│   │   ├── Books/
+│   │   └── Genres/
+│   ├── Mappings/
+│   ├── Validators/
+│   └── ViewModels/
+├── Controllers/
+│   └── V1/
+├── Domain/
+│   └── Entities/
+├── Infrastructure/
+│   └── Data/
+├── Migrations/
+├── Tests/
+│   └── Features/
+│       └── Converters/          # Testes dos conversores
+├── docker-compose.yml
+├── start-postgres.sh
+└── start-postgres.bat
+```
+
+## 🚀 Próximos Passos
+
+- [x] ~~Containerização com Docker~~ ✅ **Implementado - PostgreSQL**
+- [x] ~~Otimização de campos de data~~ ✅ **Implementado - DateOnly para datas simples**
+- [x] ~~Correção de problemas de timezone~~ ✅ **Implementado - Conversores JSON customizados**
+- [ ] Implementar autenticação e autorização
+- [ ] Adicionar cache (Redis)
+- [ ] Implementar logging estruturado (Serilog)
+- [ ] Adicionar métricas e monitoramento
+- [ ] Implementar rate limiting
+- [ ] Adicionar testes de integração
+- [ ] CI/CD pipeline
+
+## 🐛 Solução de Problemas
+
+### Problema: Data enviada retorna com um dia a menos
+**Causa**: Problemas de timezone ao converter DateOnly para JSON e vice-versa.
+
+**Solução**: Implementamos conversores JSON customizados que:
+- Serializam sempre no formato ISO (yyyy-MM-dd)
+- Deserializam múltiplos formatos (ISO, brasileiro, americano)
+- Usam cultura invariante para evitar problemas de localização
+- Evitam conversões de timezone desnecessárias
+
+## 📄 Licença
+
+Este projeto é um exemplo de implementação de API REST com .NET 8 e não possui licença específica.
